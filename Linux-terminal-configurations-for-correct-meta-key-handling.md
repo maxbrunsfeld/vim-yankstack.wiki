@@ -1,4 +1,4 @@
-Ever wondered why your `Alt+` key combinations are working in your terminal?
+Ever wondered why your `Alt+` key combinations are not working in your terminal?
 Chances are your terminal is in 7bit mode.
 
 And that is exactly why you can't use Alt-p, Alt-P key combinations of YankStak (they are default mappings)
