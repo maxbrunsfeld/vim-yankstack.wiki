@@ -1,7 +1,7 @@
 Ever wondered why your `Alt+` key combinations are not working in your terminal?
 Chances are your terminal is in 7bit mode.
 
-And that is exactly why you can't use Alt-p, Alt-P key combinations of YankStak (they are default mappings)
+And that is exactly why you can't use Alt-p, Alt-P key combinations of YankStack (they are default mappings)
 
 There is a [ticket](https://github.com/maxbrunsfeld/vim-yankstack/issues/34) regarding this, if you want some background.
 
